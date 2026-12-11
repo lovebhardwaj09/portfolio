@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Love Bhardwaj | Full Stack Developer</title>
+  <meta name="theme-color" content="#0a0d1a" />
+  <meta name="description" content="Portfolio of Love Bhardwaj, Software Engineer skilled in Angular, Spring Boot, Java and React Native." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- THEME SWITCHER (pure CSS: radio inputs + :has()) -->
+  <input type="radio" name="theme" id="theme-light" class="theme-radio" />
+  <input type="radio" name="theme" id="theme-dark" class="theme-radio" checked />
+  <input type="radio" name="theme" id="theme-warm" class="theme-radio" />
+  <div class="theme-switch" role="group" aria-label="Choose theme">
+    <span class="knob" aria-hidden="true"></span>
+    <label for="theme-light" title="Light theme" aria-label="Light theme">☀️</label>
+    <label for="theme-dark" title="Dark theme" aria-label="Dark theme">🌙</label>
+    <label for="theme-warm" title="Warm theme" aria-label="Warm theme">🔥</label>
+  </div>
+
+  <!-- Animated background -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="grid"></span>
+  </div>
+
+  <!-- NAV (CSS-only mobile menu) -->
+  <header class="nav">
+    <a href="#home" class="logo">Portfolio<span></span></a>
+    <input type="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="burger" aria-label="Toggle menu"><i></i><i></i><i></i></label>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="pill">Hire me</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello"><span class="wave">👋</span> Hello, I'm</p>
+        <h1>Love <span class="grad">Bhardwaj</span></h1>
+        <div class="role-line">
+          <span>I build&nbsp;</span>
+          <div class="role-window">
+            <div class="role-list">
+              <b>Full Stack Apps</b>
+              <b>Angular Frontends</b>
+              <b>React Native Apps</b>
+              <b>Spring Boot APIs</b>
+              <b>Full Stack Apps</b>
+            </div>
+          </div>
+        </div>
+        <p class="lead">
+          Software Engineer shipping healthcare web and mobile products with Angular, Spring Boot
+          and React Native. I love problem-solving and learning new tools.
+        </p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">View my work</a>
+          <a href="#contact" class="btn ghost">Contact me</a>
+        </div>
+        <ul class="socials">
+          <li><a href="mailto:2001love76@gmail.com" aria-label="Email">✉ Email</a></li>
+          <li><a href="tel:+919520281738" aria-label="Phone">☎ Call</a></li>
+          <!-- TODO: put your real links below -->
+          <li><a href="https://github.com/lovebhardwaj09" aria-label="GitHub">⌥ GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/love-bhardwaj-377448319/" aria-label="LinkedIn">in LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-wrap">
+          <div class="ring"></div>
+          <div class="avatar"><img src="C:\Users\sept9\OneDrive\Desktop\porfolio\image.png" alt="Portrait of Love Bhardwaj" width="640" height="640" /></div>
+        </div>
+        <div class="code-card float">
+          <div class="dots"><i></i><i></i><i></i></div>
+<pre><span class="k">const</span> <span class="v">love</span> = {
+  <span class="p">role</span>: <span class="s">"Software Engineer"</span>,
+  <span class="p">web</span>: [<span class="s">"Angular"</span>, <span class="s">"HTML/CSS"</span>],
+  <span class="p">backend</span>: [<span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>],
+  <span class="p">mobile</span>: <span class="s">"React Native"</span>,
+  <span class="p">openToWork</span>: <span class="k">true</span>
+};</pre>
+        </div>
+        <div class="chip-float c1 float">Angular</div>
+        <div class="chip-float c2 float">Spring Boot</div>
+        <div class="chip-float c3 float">React Native</div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats reveal">
+      <div class="stat"><strong>1.5+</strong><span>Years of experience</span></div>
+      <div class="stat"><strong>Web + Mobile</strong><span>Production apps shipped</span></div>
+      <div class="stat"><strong>10+</strong><span>Modules built</span></div>
+      <div class="stat"><strong>MCA</strong><span>Quantum University</span></div>
+    </section>
+
+    <!-- ABOUT -->
+        <section id="about" class="section">
+      <h2 class="title reveal"><small>01</small> About me</h2>
+      <div class="about reveal">
+        <p>
+          I'm a <b>Full Stack Developer</b> from Shamli, Uttar Pradesh. I work with Java, Angular and
+          Spring Boot, and I've shipped real web and mobile applications in a production environment.
+        </p>
+        <p>
+          Currently I'm a Software Engineer at <b>Mathesis Labs Technologies</b>, working on
+          <b>Smile AI</b>, a healthcare and dental management platform, on both the Angular web app and the
+          React Native Android app. I started there as an intern in June 2025 and grew into the role.
+        </p>
+        <p>
+          I'm looking for opportunities where I can apply my skills in a dynamic, challenging
+          environment and keep learning.
+        </p>
+        <div class="tags">
+          <span>🏸 Badminton</span>
+          <span>🎧 Music</span>
+          <span>🗣 Hindi</span>
+          <span>🗣 English</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="title reveal"><small>02</small> Skills</h2>
+
+      <div class="skill-grid">
+        <article class="card reveal">
+          <h3>🎨 Frontend</h3>
+          <div class="chips"><span>Angular</span><span>HTML</span><span>CSS</span><span>Responsive UI</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>⚙️ Backend</h3>
+          <div class="chips"><span>Java</span><span>Spring Boot</span><span>REST API Integration</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>📱 Mobile</h3>
+          <div class="chips"><span>React Native</span><span>Navigation</span><span>State / Context</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>🗄️ Database</h3>
+          <div class="chips"><span>MySQL</span><span>SQL</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>🧰 Tools</h3>
+          <div class="chips"><span>Git</span><span>Power BI</span><span>Microsoft Office</span></div>
+        </article>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="track">
+          <span>Java</span><span>Angular</span><span>Spring Boot</span><span>React Native</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>Git</span><span>REST APIs</span><span>Power BI</span><span>SQL</span>
+          <span>Java</span><span>Angular</span><span>Spring Boot</span><span>React Native</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>Git</span><span>REST APIs</span><span>Power BI</span><span>SQL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2 class="title reveal"><small>03</small> Experience</h2>
+
+      <div class="timeline">
+
+        <article class="t-item reveal">
+          <span class="node"></span>
+          <div class="card">
+            <div class="meta">Dec 2025 – Present</div>
+            <h3>Software Engineer</h3>
+            <p class="org">Mathesis Labs Technologies Pvt. Ltd.</p>
+            <ul>
+              <li>Building and enhancing the <b>Smile AI</b> web app (Angular), a healthcare and dental management platform.</li>
+              <li>Delivered modules: Patient Dashboard, Appointments, Prescription &amp; Diagnosis, Treatment Planning, Billing &amp; Revenue Reporting, Inventory.</li>
+              <li>Built responsive, component-based UIs and integrated REST APIs for clinical workflows.</li>
+              <li>Developed the <b>Smile AI Android app</b> (React Native): screens, navigation, API integration, Files and Family Member Management.</li>
+              <li>Resolved issues across REST integration, navigation, state/context management and UI/UX.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="t-item reveal">
+          <span class="node"></span>
+          <div class="card">
+            <div class="meta">Jun 2025 – Nov 2025</div>
+            <h3>Full Stack Developer Intern</h3>
+            <p class="org">Mathesis Labs Technologies Pvt. Ltd.</p>
+            <ul>
+              <li>Applied full stack concepts on live apps using Angular and Spring Boot.</li>
+              <li>Developed frontend components, integrated REST APIs, and fixed bugs under team guidance.</li>
+              <li>Gained hands-on experience with SQL, Git, debugging and production workflows.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="title reveal"><small>04</small> Projects</h2>
+
+      <div class="project-grid">
+
+        <article class="project featured reveal">
+          <div class="thumb t1"><span>Smile AI</span></div>
+          <div class="body">
+            <h3>Smile AI Web Application</h3>
+            <p>Healthcare and dental management platform with patient dashboards, appointments, prescriptions, treatment plans, billing and inventory.</p>
+            <div class="chips sm"><span>Angular</span><span>REST API</span><span>Responsive UI</span></div>
+          </div>
+        </article>
+
+        <article class="project featured reveal">
+          <div class="thumb t2"><span>Smile AI Mobile</span></div>
+          <div class="body">
+            <h3>Smile AI Android App</h3>
+            <p>Patient-facing mobile app covering appointments, prescriptions, diagnosis, treatment plans, billing, files and family members.</p>
+            <div class="chips sm"><span>React Native</span><span>Navigation</span><span>Context API</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="thumb t3"><span>HMS</span></div>
+          <div class="body">
+            <h3>Hospital Management System</h3>
+            <p>Desktop app for patient registration, doctor and staff records, appointment tracking and billing, backed by a relational database.</p>
+            <div class="chips sm"><span>Java Swing</span><span>AWT</span><span>SQL</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="thumb t4"><span>Power BI</span></div>
+          <div class="body">
+            <h3>Pizza Paradise Dashboard</h3>
+            <p>Interactive sales dashboard with charts, KPIs and filters showing trends, revenue and order patterns.</p>
+            <div class="chips sm"><span>Power BI</span><span>Data Viz</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="thumb t5"><span>Clone</span></div>
+          <div class="body">
+            <h3>Amazon Clone</h3>
+            <p>Front-end clone of a large e-commerce interface: layout, product listings and responsive styling.</p>
+            <div class="chips sm"><span>HTML</span><span>CSS</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2 class="title reveal"><small>05</small> Education &amp; Learning</h2>
+
+      <div class="edu-grid">
+        <article class="card reveal">
+          <div class="meta">Aug 2022 – Aug 2024</div>
+          <h3>MCA</h3>
+          <p class="org">Quantum University, Roorkee</p>
+          <p>Java, SQL and software engineering, applied in projects like the Hospital Management System.</p>
+        </article>
+        <article class="card reveal">
+          <div class="meta">Jul 2019 – Jun 2022</div>
+          <h3>B.Sc</h3>
+          <p class="org">Gurukul Kangari University, Haridwar</p>
+          <p>Built core analytical, problem-solving and computer science fundamentals.</p>
+        </article>
+        <article class="card reveal">
+          <div class="meta">2018 – 2019</div>
+          <h3>12th (Science)</h3>
+          <p class="org">SSIC Inter College, Shamli</p>
+          <p>Foundation in mathematics and core sciences.</p>
+        </article>
+        <article class="card reveal">
+          <div class="meta">2017 – 2018</div>
+          <h3>10th</h3>
+          <p class="org">SSIC Inter College, Shamli</p>
+          <p>Secondary education with a foundation in core subjects.</p>
+        </article>
+      </div>
+
+      <div class="certs reveal">
+        <h3>🏅 Workshops &amp; Certifications</h3>
+        <ul>
+          <li>Advanced Excel Workshop (3 hrs) and Data Analytics Course (MS Excel, Power BI, PowerPoint), Ira Skills</li>
+          <li>Participant, Engineers Day Technical Quiz Competition</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2 class="title reveal"><small>06</small> Let's work together</h2>
+      <div class="contact-box reveal">
+        <p>
+          I'm open to full stack, Angular and React Native opportunities. Drop me a message and I'll get back to you.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:2001love76@gmail.com" class="btn primary">✉ 2001love76@gmail.com</a>
+          <a href="tel:+919520281738" class="btn ghost">☎ 09520281738</a>
+        </div>
+        <p class="loc">📍 Shamli, Uttar Pradesh, India</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Love Bhardwaj</p>
+    <a href="#home" class="top">↑ Back to top</a>
+  </footer>
+
+</body>
+</html>
