@@ -628,3 +628,10 @@ h1 {
   /* Stop the page scrolling behind the open menu */
   html:has(.links:target) { overflow: hidden; }
 }
+/* =========================================================
+   SAME COLOR FOR ALL PROJECT CARD THUMBS
+   ========================================================= */
+.thumb,
+.t1, .t2, .t3, .t4, .t5 {
+  background: linear-gradient(135deg, var(--a1), var(--a2));
+}
