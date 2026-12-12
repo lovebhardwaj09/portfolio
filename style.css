@@ -527,3 +527,104 @@ h1 {
 @media (max-width: 760px) {
   .theme-switch { right: 12px; bottom: 12px; }
 }
+
+/* =========================================================
+   MOBILE FIXES
+   ========================================================= */
+
+/* Blur moved to a pseudo-element so the fixed mobile menu
+   is positioned against the viewport, not the header */
+.nav {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  animation: slideDown 0.8s ease backwards; /* "both" kept the transform active */
+}
+.nav::before {
+  content: "";
+  position: absolute; inset: 0; z-index: -1;
+  background: var(--nav-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@media (max-width: 760px) {
+  .nav { padding: 10px 5vw; }
+
+  /* Bigger, easier-to-tap burger button */
+  .burger {
+    width: 44px; height: 44px;
+    padding: 0 8px; margin-right: -8px;
+    justify-content: center;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Full-height slide-in menu */
+  .links {
+    top: 0; right: 0; bottom: 0; left: auto;
+    height: 100vh; height: 100dvh;
+    width: min(300px, 82vw);
+    z-index: 55;
+    padding: 80px 24px 24px;
+    visibility: hidden;
+    transition: transform 0.4s ease, visibility 0s linear 0.4s;
+  }
+  #menu-toggle:checked ~ .links {
+    visibility: visible;
+    transition-delay: 0s;
+    box-shadow: -20px 0 60px rgba(0, 0, 0, 0.35);
+  }
+
+  /* Hero */
+  .hero { min-height: auto; padding: 100px 5vw 60px; }
+  .hero-visual { min-height: 500px; }
+  .avatar-wrap { width: 230px; height: 230px; }
+
+  /* Sections */
+  .section { padding-left: 5vw; padding-right: 5vw; }
+  .stats { margin: 0 5vw; padding: 20px 14px; gap: 14px; }
+  .card { padding: 20px; }
+  .project-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .stats { grid-template-columns: 1fr 1fr; }
+  .stat span { font-size: 0.8rem; }
+
+  .cta .btn { flex: 1 1 100%; text-align: center; }
+
+  .contact-box { padding: 36px 18px; }
+  .contact-links .btn {
+    width: 100%; text-align: center;
+    word-break: break-word;      /* long email no longer overflows */
+  }
+
+  .footer { justify-content: center; text-align: center; }
+}
+
+/* =========================================================
+   CSS-ONLY MENU (:target) - closes when any link is tapped
+   ========================================================= */
+@media (max-width: 760px) {
+  .burger { display: flex; position: relative; }
+  .burger-close { display: none; }
+
+  /* Open state: swap the burger for the X */
+  .nav:has(.links:target) .burger-open  { display: none; }
+  .nav:has(.links:target) .burger-close { display: flex; }
+
+  .burger-close i:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .burger-close i:nth-child(2) { opacity: 0; }
+  .burger-close i:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+  /* Show the menu */
+  .links:target {
+    transform: none;
+    visibility: visible;
+    transition-delay: 0s;
+    box-shadow: none;
+  }
+
+  /* Stop the page scrolling behind the open menu */
+  html:has(.links:target) { overflow: hidden; }
+}
